@@ -1,0 +1,36 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Obsidian (per-user, not template-level)
+.obsidian/
+
+# Secrets / API keys — NEVER commit these
+.env
+.env.local
+*.key
+*.pem
+secrets/
+credentials.json
+
+# Sensitive personal data paths
+**/private/
+**/confidential/
+
+# Local IDE settings
+.vscode/
+.idea/
+
+# Temp files
+tmp/
+*.tmp
+*.log
+
+# Python / Node scaffolding (if users add code)
+__pycache__/
+*.pyc
+node_modules/
+.venv/
+venv/
